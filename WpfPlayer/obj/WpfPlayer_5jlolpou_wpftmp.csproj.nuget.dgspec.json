@@ -1,0 +1,162 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\seita\\Desktop\\WpfPlayer\\WpfPlayer\\WpfPlayer.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\seita\\Desktop\\WpfPlayer\\NativeCore\\NativeCore.vcxproj": {
+      "restore": {
+        "projectUniqueName": "C:\\Users\\seita\\Desktop\\WpfPlayer\\NativeCore\\NativeCore.vcxproj",
+        "projectName": "NativeCore",
+        "projectPath": "C:\\Users\\seita\\Desktop\\WpfPlayer\\NativeCore\\NativeCore.vcxproj",
+        "UsingMicrosoftNETSdk": false,
+        "frameworks": {
+          "native": {
+            "projectReferences": {}
+          }
+        }
+      },
+      "frameworks": {
+        "native": {}
+      }
+    },
+    "C:\\Users\\seita\\Desktop\\WpfPlayer\\PlayerWrapper\\PlayerWrapper.vcxproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\seita\\Desktop\\WpfPlayer\\PlayerWrapper\\PlayerWrapper.vcxproj",
+        "projectName": "PlayerWrapper",
+        "projectPath": "C:\\Users\\seita\\Desktop\\WpfPlayer\\PlayerWrapper\\PlayerWrapper.vcxproj",
+        "packagesPath": "C:\\Users\\seita\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\seita\\Desktop\\WpfPlayer\\PlayerWrapper\\obj\\",
+        "projectStyle": "PackageReference",
+        "UsingMicrosoftNETSdk": false,
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\seita\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\seita\\Desktop\\WpfPlayer\\NativeCore\\NativeCore.vcxproj": {
+                "projectPath": "C:\\Users\\seita\\Desktop\\WpfPlayer\\NativeCore\\NativeCore.vcxproj"
+              }
+            }
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "secondaryFramework": "native",
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\seita\\Desktop\\WpfPlayer\\WpfPlayer\\WpfPlayer.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\seita\\Desktop\\WpfPlayer\\WpfPlayer\\WpfPlayer.csproj",
+        "projectName": "WpfPlayer",
+        "projectPath": "C:\\Users\\seita\\Desktop\\WpfPlayer\\WpfPlayer\\WpfPlayer.csproj",
+        "packagesPath": "C:\\Users\\seita\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\seita\\Desktop\\WpfPlayer\\WpfPlayer\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\seita\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "C:\\Users\\seita\\Desktop\\WpfPlayer\\PlayerWrapper\\PlayerWrapper.vcxproj": {
+                "projectPath": "C:\\Users\\seita\\Desktop\\WpfPlayer\\PlayerWrapper\\PlayerWrapper.vcxproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WPF": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

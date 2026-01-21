@@ -1,0 +1,55 @@
+﻿[
+  {
+    "Id": "001",
+    "Name": "Bosch51",
+    "IpAddress": "192.168.168.51",
+    "Type": "PTZ",
+    "MainStream": "",
+    "SubStream": "rtsp://service:!QAZ2wsx@192.168.168.51/h264",
+    "VcaUrl": "rtsp://service:!QAZ2wsx@192.168.168.51/rtsp_tunnel?p=0&h26x=4&vcd=1",
+    "Group": "3"
+  },
+  {
+    "Id": "002",
+    "Name": "Bosch52",
+    "IpAddress": "192.168.168.52",
+    "Type": "PTZ",
+    "MainStream": "",
+    "SubStream": "rtsp://service:!QAZ2wsx@192.168.168.52/h264",
+    "VcaUrl": "rtsp://service:!QAZ2wsx@192.168.168.52/rtsp_tunnel?p=0&h26x=4&vcd=1",
+    "Group": "4"
+  },
+  {
+    "Id": "003",
+    "Name": "Bosch56",
+    "IpAddress": "192.168.168.56",
+    "Type": "PTZ",
+    "MainStream": "rtsp://service:!QAZ2wsx@192.168.168.56/h264",
+    "SubStream": "",
+    "VcaUrl": "rtsp://service:!QAZ2wsx@192.168.168.56/rtsp_tunnel?p=0&h26x=4&vcd=1",
+    "Group": "4"
+  },
+  {
+    "Id": "004",
+    "Name": "Bosch57",
+    "IpAddress": "192.168.168.57",
+    "Type": "Fixed",
+    "MainStream": "rtsp://service:!QAZ2wsx@192.168.168.57/?line=3&inst=1",
+    "SubStream": "",
+    "VcaUrl": "rtsp://service:!QAZ2wsx@192.168.168.57/rtsp_tunnel?p=0&h26x=4&vcd=1",
+    "Group": "2"
+  },
+  {
+    "Id": "101",
+    "Name": "Feeder (Socket Remote)",
+    "IpAddress": "127.0.0.1",
+    "Type": "Fixed",
+    "Group": "2",
+    "Mode": "Socket",
+    "SocketIpAddress": "127.0.0.1",
+    "SocketPort": 5555,
+    "SocketWidth": 1920,
+    "SocketHeight": 1080,
+    "SocketFps": 30
+  }
+]

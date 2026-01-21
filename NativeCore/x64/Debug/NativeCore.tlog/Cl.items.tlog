@@ -1,0 +1,11 @@
+C:\Users\seita\Desktop\WpfPlayer\NativeCore\ChannelRenderer.cpp;C:\Users\seita\Desktop\WpfPlayer\NativeCore\x64\Debug\ChannelRenderer.obj
+C:\Users\seita\Desktop\WpfPlayer\NativeCore\dllmain.cpp;C:\Users\seita\Desktop\WpfPlayer\NativeCore\x64\Debug\dllmain.obj
+C:\Users\seita\Desktop\WpfPlayer\NativeCore\dll_exports.cpp;C:\Users\seita\Desktop\WpfPlayer\NativeCore\x64\Debug\dll_exports.obj
+C:\Users\seita\Desktop\WpfPlayer\NativeCore\pch.cpp;C:\Users\seita\Desktop\WpfPlayer\NativeCore\x64\Debug\pch.obj
+C:\Users\seita\Desktop\WpfPlayer\NativeCore\ChannelPlayer.cpp;C:\Users\seita\Desktop\WpfPlayer\NativeCore\x64\Debug\ChannelPlayer.obj
+C:\Users\seita\Desktop\WpfPlayer\NativeCore\PlaybackPlayer.cpp;C:\Users\seita\Desktop\WpfPlayer\NativeCore\x64\Debug\PlaybackPlayer.obj
+C:\Users\seita\Desktop\WpfPlayer\NativeCore\RtspSource.cpp;C:\Users\seita\Desktop\WpfPlayer\NativeCore\x64\Debug\RtspSource.obj
+C:\Users\seita\Desktop\WpfPlayer\NativeCore\SocketSource.cpp;C:\Users\seita\Desktop\WpfPlayer\NativeCore\x64\Debug\SocketSource.obj
+C:\Users\seita\Desktop\WpfPlayer\NativeCore\StreamDecoder.cpp;C:\Users\seita\Desktop\WpfPlayer\NativeCore\x64\Debug\StreamDecoder.obj
+C:\Users\seita\Desktop\WpfPlayer\NativeCore\VcaStreamReader.cpp;C:\Users\seita\Desktop\WpfPlayer\NativeCore\x64\Debug\VcaStreamReader.obj
+C:\Users\seita\Desktop\WpfPlayer\NativeCore\VideoManager.cpp;C:\Users\seita\Desktop\WpfPlayer\NativeCore\x64\Debug\VideoManager.obj

@@ -1,0 +1,27 @@
+﻿[
+  {
+    "Id": "1",
+    "Name": "Office",
+    "UpperId": "",
+    "Level": "1"
+
+  },
+  {
+    "Id": "2",
+    "Name": "Area1",
+    "UpperId": "1",
+    "Level": "2"
+  },
+  {
+    "Id": "3",
+    "Name": "Area2",
+    "UpperId": "1",
+    "Level": "2"
+  },
+  {
+    "Id": "4",
+    "Name": "Area3",
+    "UpperId": "3",
+    "Level": "3"
+  }
+]

@@ -1,0 +1,57 @@
+<Window x:Class="WpfPlayer.PlaybackWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfPlayer"
+        xmlns:vm="clr-namespace:WpfPlayer.ViewModels"
+        mc:Ignorable="d"
+        Title="RTSP Playback Test" Height="600" Width="800" Background="#1E1E1E">
+    
+    <Window.DataContext>
+        <vm:PlaybackViewModel/>
+    </Window.DataContext>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Video Display -->
+        <Border Grid.Row="0" BorderBrush="#333" BorderThickness="1" Background="Black">
+            <Image x:Name="VideoImage" Stretch="Uniform"/>
+        </Border>
+
+        <!-- Controls -->
+        <Border Grid.Row="1" Padding="10" Background="#2D2D30">
+            <StackPanel>
+                <!-- URL Input -->
+                <DockPanel LastChildFill="True" Margin="0,0,0,10">
+                    <TextBlock Text="RTSP URL:" Foreground="White" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                    <TextBox Text="{Binding RtspUrl, UpdateSourceTrigger=PropertyChanged}" Background="#333" Foreground="White" Padding="5"/>
+                </DockPanel>
+
+                <!-- Buttons -->
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                    <Button Content="Play" Command="{Binding PlayCommand}" Width="80" Margin="5"/>
+                    <Button Content="Stop" Command="{Binding StopCommand}" Width="80" Margin="5" Background="#C42B1C" Foreground="White"/>
+                    
+                    <TextBlock Text="Speed:" Foreground="White" VerticalAlignment="Center" Margin="20,0,5,0"/>
+                    <Button Content="-4x" Command="{Binding SetSpeedCommand}" CommandParameter="-4" Margin="2"/>
+                    <Button Content="-2x" Command="{Binding SetSpeedCommand}" CommandParameter="-2" Margin="2"/>
+                    <Button Content="-1x" Command="{Binding SetSpeedCommand}" CommandParameter="-1" Margin="2"/>
+                    <Button Content="1x" Command="{Binding SetSpeedCommand}" CommandParameter="1" Margin="2"/>
+                    <Button Content="2x" Command="{Binding SetSpeedCommand}" CommandParameter="2" Margin="2"/>
+                    <Button Content="4x" Command="{Binding SetSpeedCommand}" CommandParameter="4" Margin="2"/>
+                </StackPanel>
+            </StackPanel>
+        </Border>
+
+        <!-- Status Bar -->
+        <StatusBar Grid.Row="2" Background="#007ACC" Foreground="White">
+            <TextBlock Text="{Binding StatusMessage}"/>
+        </StatusBar>
+    </Grid>
+</Window>

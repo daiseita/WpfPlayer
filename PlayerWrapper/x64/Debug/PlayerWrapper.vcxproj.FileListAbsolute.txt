@@ -1,0 +1,12 @@
+C:\Users\seita\Desktop\WpfPlayer\x64\Debug\Ijwhost.dll
+C:\Users\seita\Desktop\WpfPlayer\x64\Debug\PlayerWrapper.deps.json
+C:\Users\seita\Desktop\WpfPlayer\x64\Debug\PlayerWrapper.runtimeconfig.json
+C:\Users\seita\Desktop\WpfPlayer\PlayerWrapper\x64\Debug\PlayerWrapper.genruntimeconfig.cache
+C:\Users\seita\Desktop\AntiGravity\WpfPlayer\x64\Debug\Ijwhost.dll
+C:\Users\seita\Desktop\AntiGravity\WpfPlayer\x64\Debug\PlayerWrapper.deps.json
+C:\Users\seita\Desktop\AntiGravity\WpfPlayer\x64\Debug\PlayerWrapper.runtimeconfig.json
+C:\Users\seita\Desktop\AntiGravity\WpfPlayer\PlayerWrapper\x64\Debug\PlayerWrapper.genruntimeconfig.cache
+D:\GitBase\wpfPlay從c++開始\修改中\WpfPlayer\x64\Debug\Ijwhost.dll
+D:\GitBase\wpfPlay從c++開始\修改中\WpfPlayer\x64\Debug\PlayerWrapper.deps.json
+D:\GitBase\wpfPlay從c++開始\修改中\WpfPlayer\x64\Debug\PlayerWrapper.runtimeconfig.json
+D:\GitBase\wpfPlay從c++開始\修改中\WpfPlayer\PlayerWrapper\x64\Debug\PlayerWrapper.genruntimeconfig.cache

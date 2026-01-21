@@ -1,0 +1,3 @@
+﻿  AssemblyInfo.obj : 發現 MSIL 模組。MSIL 的累加連結已停用。正在執行完整連結
+PlayerWrapper.obj : warning LNK4248: 無法解析的 typeref 語彙基元 (0100002C) (對 'IDirect3DSurface9' 而言)，映像可能無法執行
+  PlayerWrapper.vcxproj -> C:\Users\seita\Desktop\WpfPlayer\x64\Debug\PlayerWrapper.dll

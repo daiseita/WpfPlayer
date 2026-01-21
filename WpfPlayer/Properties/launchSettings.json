@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "WpfPlayer": {
+      "commandName": "Project",
+      "nativeDebugging": true
+    }
+  }
+}

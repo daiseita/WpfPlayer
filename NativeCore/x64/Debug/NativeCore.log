@@ -1,0 +1,96 @@
+﻿  pch.cpp
+C:\ffmpeg4-4-4\include\libavutil\rational.h(1,1): warning C4819: 檔案含有無法在目前字碼頁 (950) 中表示的字元。請以 Unicode 格式儲存檔案以防止資料遺失
+  (編譯來源檔案 'pch.cpp')
+  
+  ChannelRenderer.cpp
+  dllmain.cpp
+  dll_exports.cpp
+C:\Users\seita\Desktop\WpfPlayer\NativeCore\dll_exports.cpp(1,1): warning C4819: 檔案含有無法在目前字碼頁 (950) 中表示的字元。請以 Unicode 格式儲存檔案以防止資料遺失
+C:\Users\seita\Desktop\WpfPlayer\NativeCore\ChannelPlayer.h(48,36): warning C4251: 'ChannelPlayer::m_pDecoder': 'std::unique_ptr<StreamDecoder,std::default_delete<StreamDecoder>>' 必須有 DLL 介面，才能由 'ChannelPlayer'的用戶端使用
+  (編譯來源檔案 '/dll_exports.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\memory(3347,7):
+      請參閱 'std::unique_ptr<StreamDecoder,std::default_delete<StreamDecoder>>' 的宣告
+  
+C:\Users\seita\Desktop\WpfPlayer\NativeCore\ChannelPlayer.h(51,38): warning C4251: 'ChannelPlayer::m_pRenderer': 'std::unique_ptr<ChannelRenderer,std::default_delete<ChannelRenderer>>' 必須有 DLL 介面，才能由 'ChannelPlayer'的用戶端使用
+  (編譯來源檔案 '/dll_exports.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\memory(3347,7):
+      請參閱 'std::unique_ptr<ChannelRenderer,std::default_delete<ChannelRenderer>>' 的宣告
+  
+C:\Users\seita\Desktop\WpfPlayer\NativeCore\ChannelPlayer.h(54,17): warning C4251: 'ChannelPlayer::m_decodeThread': 'std::thread' 必須有 DLL 介面，才能由 'ChannelPlayer'的用戶端使用
+  (編譯來源檔案 '/dll_exports.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\thread(42,19):
+      請參閱 'std::thread' 的宣告
+  
+C:\Users\seita\Desktop\WpfPlayer\NativeCore\ChannelPlayer.h(55,23): warning C4251: 'ChannelPlayer::m_stopFlag': 'std::atomic<bool>' 必須有 DLL 介面，才能由 'ChannelPlayer'的用戶端使用
+  (編譯來源檔案 '/dll_exports.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\atomic(2131,8):
+      請參閱 'std::atomic<bool>' 的宣告
+  
+C:\Users\seita\Desktop\WpfPlayer\NativeCore\ChannelPlayer.h(59,43): warning C4251: 'ChannelPlayer::m_startTime': 'std::chrono::time_point<std::chrono::steady_clock,std::chrono::nanoseconds>' 必須有 DLL 介面，才能由 'ChannelPlayer'的用戶端使用
+  (編譯來源檔案 '/dll_exports.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_chrono.hpp(200,11):
+      請參閱 'std::chrono::time_point<std::chrono::steady_clock,std::chrono::nanoseconds>' 的宣告
+  
+C:\Users\seita\Desktop\WpfPlayer\NativeCore\ChannelPlayer.h(69,16): warning C4251: 'ChannelPlayer::m_vcaMutex': 'std::mutex' 必須有 DLL 介面，才能由 'ChannelPlayer'的用戶端使用
+  (編譯來源檔案 '/dll_exports.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\mutex(98,19):
+      請參閱 'std::mutex' 的宣告
+  
+C:\Users\seita\Desktop\WpfPlayer\NativeCore\ChannelPlayer.h(72,16): warning C4251: 'ChannelPlayer::m_controlMutex': 'std::mutex' 必須有 DLL 介面，才能由 'ChannelPlayer'的用戶端使用
+  (編譯來源檔案 '/dll_exports.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\mutex(98,19):
+      請參閱 'std::mutex' 的宣告
+  
+C:\Users\seita\Desktop\WpfPlayer\NativeCore\PlaybackPlayer.h(1,1): warning C4819: 檔案含有無法在目前字碼頁 (950) 中表示的字元。請以 Unicode 格式儲存檔案以防止資料遺失
+  (編譯來源檔案 '/dll_exports.cpp')
+  
+  ChannelPlayer.cpp
+C:\Users\seita\Desktop\WpfPlayer\NativeCore\ChannelPlayer.h(48,36): warning C4251: 'ChannelPlayer::m_pDecoder': 'std::unique_ptr<StreamDecoder,std::default_delete<StreamDecoder>>' 必須有 DLL 介面，才能由 'ChannelPlayer'的用戶端使用
+  (編譯來源檔案 '/ChannelPlayer.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\memory(3347,7):
+      請參閱 'std::unique_ptr<StreamDecoder,std::default_delete<StreamDecoder>>' 的宣告
+  
+C:\Users\seita\Desktop\WpfPlayer\NativeCore\ChannelPlayer.h(51,38): warning C4251: 'ChannelPlayer::m_pRenderer': 'std::unique_ptr<ChannelRenderer,std::default_delete<ChannelRenderer>>' 必須有 DLL 介面，才能由 'ChannelPlayer'的用戶端使用
+  (編譯來源檔案 '/ChannelPlayer.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\memory(3347,7):
+      請參閱 'std::unique_ptr<ChannelRenderer,std::default_delete<ChannelRenderer>>' 的宣告
+  
+C:\Users\seita\Desktop\WpfPlayer\NativeCore\ChannelPlayer.h(54,17): warning C4251: 'ChannelPlayer::m_decodeThread': 'std::thread' 必須有 DLL 介面，才能由 'ChannelPlayer'的用戶端使用
+  (編譯來源檔案 '/ChannelPlayer.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\thread(42,19):
+      請參閱 'std::thread' 的宣告
+  
+C:\Users\seita\Desktop\WpfPlayer\NativeCore\ChannelPlayer.h(55,23): warning C4251: 'ChannelPlayer::m_stopFlag': 'std::atomic<bool>' 必須有 DLL 介面，才能由 'ChannelPlayer'的用戶端使用
+  (編譯來源檔案 '/ChannelPlayer.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\atomic(2131,8):
+      請參閱 'std::atomic<bool>' 的宣告
+  
+C:\Users\seita\Desktop\WpfPlayer\NativeCore\ChannelPlayer.h(59,43): warning C4251: 'ChannelPlayer::m_startTime': 'std::chrono::time_point<std::chrono::steady_clock,std::chrono::nanoseconds>' 必須有 DLL 介面，才能由 'ChannelPlayer'的用戶端使用
+  (編譯來源檔案 '/ChannelPlayer.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\__msvc_chrono.hpp(200,11):
+      請參閱 'std::chrono::time_point<std::chrono::steady_clock,std::chrono::nanoseconds>' 的宣告
+  
+C:\Users\seita\Desktop\WpfPlayer\NativeCore\ChannelPlayer.h(69,16): warning C4251: 'ChannelPlayer::m_vcaMutex': 'std::mutex' 必須有 DLL 介面，才能由 'ChannelPlayer'的用戶端使用
+  (編譯來源檔案 '/ChannelPlayer.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\mutex(98,19):
+      請參閱 'std::mutex' 的宣告
+  
+C:\Users\seita\Desktop\WpfPlayer\NativeCore\ChannelPlayer.h(72,16): warning C4251: 'ChannelPlayer::m_controlMutex': 'std::mutex' 必須有 DLL 介面，才能由 'ChannelPlayer'的用戶端使用
+  (編譯來源檔案 '/ChannelPlayer.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\mutex(98,19):
+      請參閱 'std::mutex' 的宣告
+  
+  PlaybackPlayer.cpp
+C:\Users\seita\Desktop\WpfPlayer\NativeCore\PlaybackPlayer.cpp(1,1): warning C4819: 檔案含有無法在目前字碼頁 (950) 中表示的字元。請以 Unicode 格式儲存檔案以防止資料遺失
+C:\Users\seita\Desktop\WpfPlayer\NativeCore\PlaybackPlayer.h(1,1): warning C4819: 檔案含有無法在目前字碼頁 (950) 中表示的字元。請以 Unicode 格式儲存檔案以防止資料遺失
+  (編譯來源檔案 '/PlaybackPlayer.cpp')
+  
+  RtspSource.cpp
+C:\Users\seita\Desktop\WpfPlayer\NativeCore\RtspSource.cpp(1,1): warning C4819: 檔案含有無法在目前字碼頁 (950) 中表示的字元。請以 Unicode 格式儲存檔案以防止資料遺失
+  SocketSource.cpp
+  StreamDecoder.cpp
+  VcaStreamReader.cpp
+  VideoManager.cpp
+  正在產生程式碼...
+     正在建立程式庫 C:\Users\seita\Desktop\WpfPlayer\x64\Debug\NativeCore.lib 和物件 C:\Users\seita\Desktop\WpfPlayer\x64\Debug\NativeCore.exp
+  NativeCore.vcxproj -> C:\Users\seita\Desktop\WpfPlayer\x64\Debug\NativeCore.dll

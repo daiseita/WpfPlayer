@@ -1,0 +1,14 @@
+C:\Users\seita\Desktop\WpfPlayer\VideoFeeder\bin\Debug\net8.0\VideoFeeder.exe
+C:\Users\seita\Desktop\WpfPlayer\VideoFeeder\bin\Debug\net8.0\VideoFeeder.deps.json
+C:\Users\seita\Desktop\WpfPlayer\VideoFeeder\bin\Debug\net8.0\VideoFeeder.runtimeconfig.json
+C:\Users\seita\Desktop\WpfPlayer\VideoFeeder\bin\Debug\net8.0\VideoFeeder.dll
+C:\Users\seita\Desktop\WpfPlayer\VideoFeeder\bin\Debug\net8.0\VideoFeeder.pdb
+C:\Users\seita\Desktop\WpfPlayer\VideoFeeder\obj\Debug\net8.0\VideoFeeder.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\seita\Desktop\WpfPlayer\VideoFeeder\obj\Debug\net8.0\VideoFeeder.AssemblyInfoInputs.cache
+C:\Users\seita\Desktop\WpfPlayer\VideoFeeder\obj\Debug\net8.0\VideoFeeder.AssemblyInfo.cs
+C:\Users\seita\Desktop\WpfPlayer\VideoFeeder\obj\Debug\net8.0\VideoFeeder.csproj.CoreCompileInputs.cache
+C:\Users\seita\Desktop\WpfPlayer\VideoFeeder\obj\Debug\net8.0\VideoFeeder.dll
+C:\Users\seita\Desktop\WpfPlayer\VideoFeeder\obj\Debug\net8.0\refint\VideoFeeder.dll
+C:\Users\seita\Desktop\WpfPlayer\VideoFeeder\obj\Debug\net8.0\VideoFeeder.pdb
+C:\Users\seita\Desktop\WpfPlayer\VideoFeeder\obj\Debug\net8.0\VideoFeeder.genruntimeconfig.cache
+C:\Users\seita\Desktop\WpfPlayer\VideoFeeder\obj\Debug\net8.0\ref\VideoFeeder.dll

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "l2L2fXq/eCQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\seita\\Desktop\\WpfPlayer\\WpfPlayer\\WpfPlayer.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\seita\\.nuget\\packages\\microsoft.xaml.behaviors.wpf\\1.1.135\\microsoft.xaml.behaviors.wpf.1.1.135.nupkg.sha512"
+  ],
+  "logs": []
+}
